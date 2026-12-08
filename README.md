@@ -5,7 +5,7 @@
 
 **Installation:**
 
-``` git pull https://github.com/mi-dy/example.git ```
+``` git pull https://github.com/mi-dy/HomeworkCA ```
 
 **Running:**
 
