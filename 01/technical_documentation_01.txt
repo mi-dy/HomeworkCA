@@ -1,0 +1,21 @@
+Chose nvim technical documentation as the evaluation target.
+
+https://neovim.io/doc/user/
+
+
+The documentation is mainly split into: 
+	- Introduction (About Nvim)
+	- User Guide (Usage, Basic and Advanced editing)
+	- API Documentation (API)
+	- Glossary and Appendices (Programming language support, Edittors language support, Version)
+
+It loosely follows the expected Tehnical Documentation Structure:
+	- It has the introduction with the product overview, purpose, intended audience and scope. Though additionally it has installation steps, tutorial and FAQ in the Intro tab aswell.
+	- There isn't a "Getting Started" panel, rather it is mixed with the Introduction panel, and becomes one mixed pannel.
+	- The "User Guide" panel is split into general usage and feature walkthrough. Use cases and troubleshooting information is also present.
+	- API documentation seems to be in check with the given structure.
+	- There isn't a sepparate troubleshooting section and the troubleshooting methods are scattered
+	- Glossary is also a bit scattered, there is not a single section for it.
+	- Appendices is present with supplementary information and planned to be deprecated features.
+
+	Though the documentation is vast and detailed it could be streamlined and in line with the expected structure for ease of accesibility of information.
