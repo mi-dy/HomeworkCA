@@ -1,0 +1,3 @@
+Debian is a free, general-purpose operating system developed by the Debian Project, a worldwide volunteer association founded by Ian Murdock on August 16, 1993.
+My favorite Linux distribution is debian, because it is very stable, secure, has a large software library and has a broad hardware support.
+edit

@@ -1,0 +1,168 @@
+7.
+man ls | grep 'file size'
+       -S     sort by file size, largest first
+
+apropos "byte count"
+wc (1)               - print newline, word, and byte counts for each file
+
+type cd
+cd is a shell builtin
+
+8.
+cd /var/log/
+pwd
+/var/log
+cd -
+pwd
+/home/mindaugas/Projects/mi-dy/HomeworkCA/02
+cd /etc/
+pwd
+/etc
+mkdir My\ Notes
+cd "My Notes"
+cd -
+cd My\ Notes
+cd-
+
+9.
+touch homework/{report1.txt,report2.txt,report3.txt,data.csv,notes.md}
+
+ls *.txt
+file1.txt  file2.txt  package_manager.txt  report1.txt  report2.txt  report3.txt
+
+ls report?.txt
+report1.txt  report2.txt  report3.txt
+
+echo rm {report1.txt,report2.txt}
+rm report1.txt report2.txt
+
+10.
+sort /etc/passwd | cut -d: -f7 | sort | uniq -c
+      2 /bin/bash
+      1 /bin/false
+      1 /bin/sync
+     26 /usr/sbin/nologin
+
+11.
+
+cd nonexixtent
+bash: echo1: command not found
+
+mkdir archive && cp homework/file2.txt archive/file2.txt
+
+less nofile.txt || echo Missing
+nofile.txt: No such file or directory
+Missing
+
+12.
+history 15
+ 2149  file.txt -f
+ 2150  grep "nonexixtent"
+ 2151  grep "file.txt"
+ 2152  grep "file" /home/
+ 2153  less nonexitent
+ 2154  less nofile.txt || echo Missing
+ 2155  nivm linux_basics.txt 
+ 2156  nvim linux_basics.txt 
+ 2157  man history
+ 2158  history
+ 2159  clear
+ 2160  history | tail -n 15
+ 2161  clear
+ 2162  man history | grep "length"
+ 2163  history 15
+
+!2159
+!c
+
+apt update
+Error: Could not open lock file /var/lib/apt/lists/lock - open (13: Permission denied)
+Error: Unable to lock directory /var/lib/apt/lists/
+Warning: Problem unlinking the file /var/cache/apt/pkgcache.bin - RemoveCaches (13: Permission denied)
+Warning: Problem unlinking the file /var/cache/apt/srcpkgcache.bin - RemoveCaches (13: Permission denied)
+mindaugas@MD:~/Projects/mi-dy/HomeworkCA/02$ sudo !ap
+sudo apt update
+[sudo] password for mindaugas: 
+
+13.
+du -sh /usr
+8.9G	/usr
+du -sh /var
+3.9G	/var
+
+du /usr | sort -h | tail -2
+5734972	/usr/lib
+9289868	/usr
+du /var | sort -h | tail -2
+2658940	/var/log
+4076492	/var
+
+file /bin/ls
+/bin/ls: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=0243f2a3ad64d635299a574bbc8ef951ddde9b21, for GNU/Linux 3.2.0, stripped
+file /etc/passwd
+/etc/passwd: ASCII text
+file test.tar 
+test.tar: POSIX tar archive (GNU)
+
+stat file1.txt 
+  File: file1.txt
+  Size: 301       	Blocks: 8          IO Block: 4096   regular file
+Device: 259,2	Inode: 12091091    Links: 1
+Access: (0664/-rw-rw-r--)  Uid: ( 1000/mindaugas)   Gid: ( 1000/mindaugas)
+Access: 2026-12-15 19:54:58.214580228 +0200
+Modify: 2026-12-15 19:54:58.214580228 +0200
+Change: 2026-12-15 19:54:58.222580571 +0200
+ Birth: 2026-12-15 19:54:58.214580228 +0200
+
+nvim file1.txt 
+
+stat file1.txt 
+  File: file1.txt
+  Size: 306       	Blocks: 8          IO Block: 4096   regular file
+Device: 259,2	Inode: 12091706    Links: 1
+Access: (0664/-rw-rw-r--)  Uid: ( 1000/mindaugas)   Gid: ( 1000/mindaugas)
+Access: 2026-12-15 21:45:01.145489682 +0200
+Modify: 2026-12-15 21:45:01.145489682 +0200
+Change: 2026-12-15 21:45:01.153490025 +0200
+ Birth: 2026-12-15 21:45:01.145489682 +0200
+
+14.
+sleep 600 &
+[1] 65578
+
+sleep 600 &
+[2] 65582
+
+jobs
+[1]-  Running                 sleep 600 &
+[2]+  Running                 sleep 600 &
+
+fg
+fg         fgconsole  fgrep      
+
+fg 1
+sleep 600
+^Z
+[1]+  Stopped                 sleep 600
+
+bg
+[1]+ sleep 600 &
+
+jobs
+[1]-  Running                 sleep 600 &
+[2]+  Running                 sleep 600 &
+
+ps
+    PID TTY          TIME CMD
+  53955 pts/3    00:00:02 bash
+  65578 pts/3    00:00:00 sleep
+  65582 pts/3    00:00:00 sleep
+  65669 pts/3    00:00:00 ps
+
+kill 65578
+[1]-  Terminated              sleep 600
+
+kill -9 65582
+[2]+  Killed                  sleep 600
+
+jobs
